@@ -1,0 +1,116 @@
+[
+  {
+    "lr": 5e-05,
+    "epochs": 2,
+    "steps_done": 822,
+    "total_steps": 822,
+    "stopped": null,
+    "train_examples": 13128,
+    "val_examples": 681,
+    "tokens_processed": 12446650,
+    "base_sft_val_loss": 2.3812,
+    "base_sft_ppl": 10.818,
+    "best_sft_val_loss": 1.3516,
+    "best_sft_ppl": 3.864,
+    "best_step": 411,
+    "base_pretrain": {
+      "first": {
+        "loss": 2.3294,
+        "ppl": 10.272
+      },
+      "strided": {
+        "loss": 2.3108,
+        "ppl": 10.083
+      }
+    },
+    "best_pretrain": {
+      "first": {
+        "loss": 2.7096,
+        "ppl": 15.023
+      },
+      "strided": {
+        "loss": 2.7004,
+        "ppl": 14.886
+      }
+    },
+    "train_minutes": 2.01,
+    "wall_minutes": 2.77,
+    "est_gpu_cost_usd": 0.182
+  },
+  {
+    "lr": 2e-05,
+    "epochs": 2,
+    "steps_done": 822,
+    "total_steps": 822,
+    "stopped": null,
+    "train_examples": 13128,
+    "val_examples": 681,
+    "tokens_processed": 12446650,
+    "base_sft_val_loss": 2.3812,
+    "base_sft_ppl": 10.818,
+    "best_sft_val_loss": 1.3671,
+    "best_sft_ppl": 3.924,
+    "best_step": 822,
+    "base_pretrain": {
+      "first": {
+        "loss": 2.3294,
+        "ppl": 10.272
+      },
+      "strided": {
+        "loss": 2.3108,
+        "ppl": 10.083
+      }
+    },
+    "best_pretrain": {
+      "first": {
+        "loss": 2.5545,
+        "ppl": 12.865
+      },
+      "strided": {
+        "loss": 2.5345,
+        "ppl": 12.61
+      }
+    },
+    "train_minutes": 1.99,
+    "wall_minutes": 2.72,
+    "est_gpu_cost_usd": 0.179
+  },
+  {
+    "lr": 0.0001,
+    "epochs": 2,
+    "steps_done": 822,
+    "total_steps": 822,
+    "stopped": null,
+    "train_examples": 13128,
+    "val_examples": 681,
+    "tokens_processed": 12446650,
+    "base_sft_val_loss": 2.3812,
+    "base_sft_ppl": 10.818,
+    "best_sft_val_loss": 1.3862,
+    "best_sft_ppl": 4.0,
+    "best_step": 411,
+    "base_pretrain": {
+      "first": {
+        "loss": 2.3294,
+        "ppl": 10.272
+      },
+      "strided": {
+        "loss": 2.3108,
+        "ppl": 10.083
+      }
+    },
+    "best_pretrain": {
+      "first": {
+        "loss": 2.9469,
+        "ppl": 19.047
+      },
+      "strided": {
+        "loss": 2.9365,
+        "ppl": 18.85
+      }
+    },
+    "train_minutes": 2.01,
+    "wall_minutes": 2.72,
+    "est_gpu_cost_usd": 0.179
+  }
+]
